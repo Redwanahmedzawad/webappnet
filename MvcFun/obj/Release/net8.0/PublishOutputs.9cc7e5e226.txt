@@ -1,0 +1,17 @@
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/MvcFun
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/publish/web.config
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/web.config
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/appsettings.Development.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/appsettings.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/appsettings.Development.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/appsettings.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/MvcFun.deps.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/MvcFun.runtimeconfig.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/publish/appsettings.Development.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/publish/appsettings.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/publish/MvcFun.deps.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/publish/publish/MvcFun.runtimeconfig.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/MvcFun.dll
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/MvcFun.deps.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/MvcFun.runtimeconfig.json
+/home/zawad/Projects/Software_Deployment_and_Evolution/webappnet/MvcFun/publish/MvcFun.pdb
